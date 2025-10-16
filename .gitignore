@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+
+# Env files
+.env
+.env.*
+
+# Google service account - never commit
+credentials.json
+
+# OS files
+.DS_Store
+Thumbs.db
